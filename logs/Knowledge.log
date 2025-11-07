@@ -1,0 +1,159 @@
+2025-11-07 08:07:23,865 - Knowledge - INFO - Created shared MongoDB connection pool
+2025-11-07 08:07:24,149 - Knowledge - INFO - Starting Knowledge Graph processing with 50 threads
+2025-11-07 08:07:24,347 - Knowledge - INFO - Initial configuration: chunk_size=65536, max_cache_size=500
+2025-11-07 08:07:25,861 - Knowledge - INFO - 🔍 _load_persisted_knowledge called - checking for Redis optimization
+2025-11-07 08:07:26,020 - Knowledge - WARNING - ❌ load_from_redis method not found - Redis support not attached
+2025-11-07 08:07:26,234 - Knowledge - INFO - load persisted knowledge: begin
+2025-11-07 08:07:26,387 - Knowledge - INFO - Loaded 0 files from persisted knowledge
+2025-11-07 08:07:26,549 - Knowledge - INFO - load persisted knowledge: end
+2025-11-07 08:07:26,746 - Knowledge - WARNING - No persisted knowledge found. Files will be queued during start()
+2025-11-07 08:07:26,927 - Knowledge - INFO - Redis support added with prefix knowledge:b1524m6:
+2025-11-07 08:07:28,211 - Knowledge - INFO - Starting knowledge initialization for ID: nNDymT-b1524m6
+2025-11-07 08:07:28,355 - Knowledge - INFO - 🔍 Checking Redis for build_id: b1524m6
+2025-11-07 08:07:28,517 - Knowledge - INFO - 🔍 Full session ID: nNDymT-b1524m6
+2025-11-07 08:07:28,684 - Knowledge - INFO - 🔍 Redis prefix will be: knowledge:b1524m6:
+2025-11-07 08:07:28,846 - Knowledge - INFO - 🔍 Using attached load_from_redis() method
+2025-11-07 08:07:29,039 - Knowledge - INFO - 🔍 Attempting to load knowledge from Redis...
+2025-11-07 08:07:29,221 - Knowledge - INFO - 🔍 Using derived instance_id for Redis lookup: b1524m6
+2025-11-07 08:07:31,092 - Knowledge - WARNING - ❌ No Redis cache found
+2025-11-07 08:07:32,979 - Knowledge - INFO - 📁 Loading knowledge from disk...
+2025-11-07 08:07:33,185 - Knowledge - INFO - load persisted docinfo: begin
+2025-11-07 08:07:33,362 - Knowledge - INFO - load persisted docinfo: end
+2025-11-07 08:07:33,555 - Knowledge - INFO - 🔍 _load_persisted_knowledge called - checking for Redis optimization
+2025-11-07 08:07:33,727 - Knowledge - INFO - ✅ load_from_redis method found - attempting Redis load
+2025-11-07 08:07:33,880 - Knowledge - INFO - 🔍 Attempting to load knowledge from Redis...
+2025-11-07 08:07:34,069 - Knowledge - INFO - 🔍 Using derived instance_id for Redis lookup: b1524m6
+2025-11-07 08:07:36,016 - Knowledge - WARNING - ❌ No Redis cache found
+2025-11-07 08:07:36,214 - Knowledge - INFO - ❌ Redis load returned False - falling back to file loading
+2025-11-07 08:07:36,371 - Knowledge - INFO - load persisted knowledge: begin
+2025-11-07 08:07:36,558 - Knowledge - INFO - Loaded 0 files from persisted knowledge
+2025-11-07 08:07:36,741 - Knowledge - INFO - load persisted knowledge: end
+2025-11-07 08:07:36,904 - Knowledge - INFO - 📁 Disk load complete in 3.76s
+2025-11-07 08:07:37,069 - Knowledge - INFO - Populating ingest queue with source files...
+2025-11-07 08:07:44,877 - Knowledge - INFO - Added 11 files from /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498 to ingest queue
+2025-11-07 08:07:45,080 - Knowledge - INFO - Worker kw1 created using shared MongoDB connection pool
+2025-11-07 08:07:45,278 - Knowledge - INFO - knowledge worker kw1 start
+2025-11-07 08:07:45,278 - Knowledge - INFO - Worker kw2 created using shared MongoDB connection pool
+2025-11-07 08:07:45,438 - Knowledge - INFO - [kw1] Queue=11, InProgress=0, PendingWorkers=0/1, Completed=0/11 (0.0%)
+2025-11-07 08:07:45,533 - Knowledge - INFO - knowledge worker kw2 start
+2025-11-07 08:07:45,533 - Knowledge - INFO - Worker kw3 created using shared MongoDB connection pool
+2025-11-07 08:07:45,626 - Knowledge - INFO - Dynamic batch size: 11 for queue=11
+2025-11-07 08:07:45,706 - Knowledge - INFO - [kw2] Queue=11, InProgress=0, PendingWorkers=0/2, Completed=0/11 (0.0%)
+2025-11-07 08:07:45,776 - Knowledge - INFO - knowledge worker kw3 start
+2025-11-07 08:07:45,778 - Knowledge - INFO - Worker kw4 created using shared MongoDB connection pool
+2025-11-07 08:07:45,856 - Knowledge - INFO - Worker kw1 processing /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/utils.py
+2025-11-07 08:07:45,934 - Knowledge - INFO - Dynamic batch size: 11 for queue=11
+2025-11-07 08:07:46,145 - Knowledge - INFO - knowledge worker kw4 start
+2025-11-07 08:07:46,156 - Knowledge - INFO - Worker kw5 created using shared MongoDB connection pool
+2025-11-07 08:07:46,242 - Knowledge - INFO - Worker kw1 processing /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/convert_wavs.py
+2025-11-07 08:07:46,592 - Knowledge - INFO - knowledge worker kw5 start
+2025-11-07 08:07:46,593 - Knowledge - INFO - Worker kw6 created using shared MongoDB connection pool
+2025-11-07 08:07:46,715 - Knowledge - INFO - Worker kw1 processing /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/data_extractor.py
+2025-11-07 08:07:46,877 - Knowledge - INFO - knowledge worker kw6 start
+2025-11-07 08:07:46,878 - Knowledge - INFO - Worker kw7 created using shared MongoDB connection pool
+2025-11-07 08:07:46,963 - Knowledge - INFO - Worker kw1 processing /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/emotion_recognition.py
+2025-11-07 08:07:47,158 - Knowledge - INFO - knowledge worker kw7 start
+2025-11-07 08:07:47,158 - Knowledge - INFO - Worker kw8 created using shared MongoDB connection pool
+2025-11-07 08:07:47,246 - Knowledge - INFO - Worker kw1 processing /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/grid_search.py
+2025-11-07 08:07:47,449 - Knowledge - INFO - knowledge worker kw8 start
+2025-11-07 08:07:47,450 - Knowledge - INFO - Worker kw9 created using shared MongoDB connection pool
+2025-11-07 08:07:47,562 - Knowledge - INFO - Worker kw1 processing /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/requirements.txt
+2025-11-07 08:07:47,734 - Knowledge - INFO - knowledge worker kw9 start
+2025-11-07 08:07:47,735 - Knowledge - INFO - Worker kw10 created using shared MongoDB connection pool
+2025-11-07 08:07:47,834 - Knowledge - INFO - Fast-tracked /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/requirements.txt (ext=.txt, size=135)
+2025-11-07 08:07:48,016 - Knowledge - INFO - knowledge worker kw10 start
+2025-11-07 08:07:48,017 - Knowledge - INFO - Worker kw11 created using shared MongoDB connection pool
+2025-11-07 08:07:48,088 - Knowledge - INFO - Worker kw1 processing /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/create_csv.py
+2025-11-07 08:07:48,302 - Knowledge - INFO - knowledge worker kw11 start
+2025-11-07 08:07:48,381 - Knowledge - INFO - Worker kw1 processing /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/README.md
+2025-11-07 08:07:48,567 - Knowledge - INFO - Fast-tracked /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/README.md (ext=.md, size=11875)
+2025-11-07 08:07:48,781 - Knowledge - INFO - Worker kw1 processing /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/parameters.py
+2025-11-07 08:07:48,971 - Knowledge - INFO - Worker kw1 processing /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/test.py
+2025-11-07 08:07:49,181 - Knowledge - INFO - Worker kw1 processing /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/deep_emotion_recognition.py
+2025-11-07 08:08:04,190 - Knowledge - INFO - [LLM_CALL] Completed: grid_search.py:chunk1, Duration: 11351ms, PromptTokens: 2352, CompletionTokens: 321, Cost: $0.00000
+2025-11-07 08:08:04,406 - Knowledge - INFO - done ingest for /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/grid_search.py
+2025-11-07 08:08:04,661 - Knowledge - INFO - [LLM_CALL] Completed: convert_wavs.py:chunk1, Duration: 14375ms, PromptTokens: 4496, CompletionTokens: 612, Cost: $0.00000
+2025-11-07 08:08:04,816 - Knowledge - INFO - done ingest for /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/convert_wavs.py
+2025-11-07 08:08:06,173 - Knowledge - INFO - [LLM_CALL] Completed: parameters.py:chunk1, Duration: 11639ms, PromptTokens: 7698, CompletionTokens: 975, Cost: $0.00000
+2025-11-07 08:08:06,364 - Knowledge - INFO - done ingest for /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/parameters.py
+2025-11-07 08:08:08,931 - Knowledge - INFO - [LLM_CALL] Completed: test.py:chunk1, Duration: 13600ms, PromptTokens: 10840, CompletionTokens: 1479, Cost: $0.00000
+2025-11-07 08:08:09,113 - Knowledge - INFO - done ingest for /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/test.py
+2025-11-07 08:08:09,605 - Knowledge - INFO - [LLM_CALL] Completed: create_csv.py:chunk1, Duration: 15925ms, PromptTokens: 14378, CompletionTokens: 1864, Cost: $0.00000
+2025-11-07 08:08:09,774 - Knowledge - INFO - done ingest for /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/create_csv.py
+2025-11-07 08:08:10,662 - Knowledge - INFO - [LLM_CALL] Completed: emotion_recognition.py:chunk1, Duration: 18635ms, PromptTokens: 25328, CompletionTokens: 2876, Cost: $0.00000
+2025-11-07 08:08:10,856 - Knowledge - INFO - done ingest for /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/emotion_recognition.py
+2025-11-07 08:08:11,929 - Knowledge - INFO - [LLM_CALL] Completed: utils.py:chunk1, Duration: 22554ms, PromptTokens: 28292, CompletionTokens: 3448, Cost: $0.00000
+2025-11-07 08:08:12,107 - Knowledge - INFO - done ingest for /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/utils.py
+2025-11-07 08:08:12,563 - Knowledge - INFO - [LLM_CALL] Completed: deep_emotion_recognition.py:chunk1, Duration: 16325ms, PromptTokens: 36818, CompletionTokens: 4375, Cost: $0.00000
+2025-11-07 08:08:12,738 - Knowledge - INFO - done ingest for /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/deep_emotion_recognition.py
+2025-11-07 08:08:13,405 - Knowledge - INFO - [LLM_CALL] Completed: data_extractor.py:chunk1, Duration: 22201ms, PromptTokens: 42224, CompletionTokens: 5001, Cost: $0.00000
+2025-11-07 08:08:13,582 - Knowledge - INFO - done ingest for /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/data_extractor.py
+2025-11-07 08:08:13,828 - Knowledge - INFO - Processing batch of 11 files
+2025-11-07 08:08:13,984 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/utils.py
+2025-11-07 08:08:14,164 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/convert_wavs.py
+2025-11-07 08:08:14,382 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/data_extractor.py
+2025-11-07 08:08:14,574 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/emotion_recognition.py
+2025-11-07 08:08:14,776 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/grid_search.py
+2025-11-07 08:08:14,966 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/requirements.txt
+2025-11-07 08:08:15,139 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/create_csv.py
+2025-11-07 08:08:15,315 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/README.md
+2025-11-07 08:08:15,464 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/parameters.py
+2025-11-07 08:08:15,626 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/test.py
+2025-11-07 08:08:15,830 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/40498/b1524m6/emotion-recognition-using-speech-40498/deep_emotion_recognition.py
+2025-11-07 08:08:16,903 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 245, Duration: 0ms
+2025-11-07 08:08:17,045 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 142ms
+2025-11-07 08:08:17,288 - Knowledge - INFO - Progress: 100.0% | Files: 11/11 | Rate: 0.21 files/sec | Queue: 0
+2025-11-07 08:08:17,501 - Knowledge - INFO - Knowledge creation complete
+2025-11-07 08:08:17,683 - Knowledge - INFO - ==================================================
+2025-11-07 08:08:17,844 - Knowledge - INFO - KNOWLEDGE GRAPH GENERATION PERFORMANCE SUMMARY
+2025-11-07 08:08:18,001 - Knowledge - INFO - ==================================================
+2025-11-07 08:08:18,225 - Knowledge - INFO - Total processing time: 53.82 seconds (0.90 minutes)
+2025-11-07 08:08:18,430 - Knowledge - INFO - Files processed: 0
+2025-11-07 08:08:18,621 - Knowledge - INFO - Processing rate: 0.00 files/second
+2025-11-07 08:08:18,815 - Knowledge - INFO - 
+[TIME_BREAKDOWN]
+2025-11-07 08:08:19,002 - Knowledge - INFO - File Reading: 0.00s (0.0%)
+2025-11-07 08:08:19,161 - Knowledge - INFO - LLM Processing: 146.61s (272.4%)
+2025-11-07 08:08:19,313 - Knowledge - INFO - MongoDB Operations: 0.00s (0.0%)
+2025-11-07 08:08:19,492 - Knowledge - INFO - Redis Operations: 0.00s (0.0%)
+2025-11-07 08:08:19,666 - Knowledge - INFO - WebSocket Communication: 0.14s (0.3%)
+2025-11-07 08:08:19,857 - Knowledge - INFO - 
+[LLM_STATS]
+2025-11-07 08:08:20,022 - Knowledge - INFO - Total LLM calls: 9
+2025-11-07 08:08:20,231 - Knowledge - INFO - Average LLM response time: 16289ms
+2025-11-07 08:08:20,402 - Knowledge - INFO - Average prompt tokens: 19158.4
+2025-11-07 08:08:20,577 - Knowledge - INFO - Average completion tokens: 2327.9
+2025-11-07 08:08:20,762 - Knowledge - INFO - Total prompt tokens: 172426
+2025-11-07 08:08:20,922 - Knowledge - INFO - Total completion tokens: 20951
+2025-11-07 08:08:21,070 - Knowledge - INFO - Total LLM cost: $0.0000
+2025-11-07 08:08:21,247 - Knowledge - INFO - 
+[DATABASE_STATS]
+2025-11-07 08:08:21,415 - Knowledge - INFO - MongoDB operations: 0
+2025-11-07 08:08:21,607 - Knowledge - INFO - Redis operations: 0
+2025-11-07 08:08:21,779 - Knowledge - INFO - 
+[COMMUNICATION_STATS]
+2025-11-07 08:08:21,962 - Knowledge - INFO - WebSocket messages sent: 2
+2025-11-07 08:08:22,136 - Knowledge - INFO - Average message size: 122.5 bytes
+2025-11-07 08:08:22,298 - Knowledge - INFO - 
+[WORKER_STATS]
+2025-11-07 08:08:22,528 - Knowledge - INFO - 
+[FILE_TYPE_STATS]
+2025-11-07 08:08:22,740 - Knowledge - INFO - 
+[SLOWEST_FILES]
+2025-11-07 08:08:22,912 - Knowledge - INFO - ==================================================
+2025-11-07 08:08:23,095 - Knowledge - INFO - ==================================================
+2025-11-07 08:08:23,254 - Knowledge - INFO - KNOWLEDGE GRAPH GENERATION PERFORMANCE SUMMARY
+2025-11-07 08:08:23,449 - Knowledge - INFO - ==================================================
+2025-11-07 08:08:23,613 - Knowledge - INFO - Total processing time: 59.28 seconds (0.99 minutes)
+2025-11-07 08:08:23,812 - Knowledge - INFO - Files processed: 11 of 11
+2025-11-07 08:08:24,038 - Knowledge - INFO - Processing rate: 0.19 files/second
+2025-11-07 08:08:24,217 - Knowledge - INFO - WebSocket messages sent: 1
+2025-11-07 08:08:24,383 - Knowledge - INFO - MongoDB operations: 11
+2025-11-07 08:08:24,574 - Knowledge - INFO - Average MongoDB ops per file: 1.00
+2025-11-07 08:08:24,720 - Knowledge - INFO - LLM costs: $0.0062
+2025-11-07 08:08:24,877 - Knowledge - INFO - Prompt tokens: 42224
+2025-11-07 08:08:25,080 - Knowledge - INFO - Completion tokens: 5001
+2025-11-07 08:08:25,245 - Knowledge - INFO - Updating org costs, total cost: 0.006222799999999999
+2025-11-07 08:08:26,759 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 242, Duration: 0ms
+2025-11-07 08:08:26,966 - Knowledge - INFO - Saving knowledge to Redis...
+2025-11-07 08:08:27,163 - Knowledge - INFO - Knowledge saved to Redis successfully
